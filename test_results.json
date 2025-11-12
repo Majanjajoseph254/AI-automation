@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "total_tests": 7,
+    "passed_tests": 7,
+    "failed_tests": 0,
+    "success_rate": "100.00%",
+    "test_run_date": "2025-11-12T08:04:43.001835"
+  },
+  "detailed_results": [
+    {
+      "test_name": "UI Elements Verification",
+      "status": "PASSED",
+      "execution_time": 0.39049768447875977,
+      "details": "All required UI elements found and functional"
+    },
+    {
+      "test_name": "Valid Credentials Test",
+      "status": "PASSED",
+      "execution_time": 0.7360224723815918,
+      "details": "Successfully logged in with valid credentials"
+    },
+    {
+      "test_name": "Invalid Credentials: Invalid username with valid password",
+      "status": "PASSED",
+      "execution_time": 0.5088951587677002,
+      "details": "Error message displayed for invalid credentials"
+    },
+    {
+      "test_name": "Invalid Credentials: Valid username with invalid password",
+      "status": "PASSED",
+      "execution_time": 0.496579647064209,
+      "details": "Error message displayed for invalid credentials"
+    },
+    {
+      "test_name": "Invalid Credentials: Empty credentials",
+      "status": "PASSED",
+      "execution_time": 1.5001823902130127,
+      "details": "Form validation prevented submission of empty fields"
+    },
+    {
+      "test_name": "Invalid Credentials: Valid username with empty password",
+      "status": "PASSED",
+      "execution_time": 1.4656362533569336,
+      "details": "Form validation prevented submission of empty fields"
+    },
+    {
+      "test_name": "Invalid Credentials: Empty username with valid password",
+      "status": "PASSED",
+      "execution_time": 1.4882524013519287,
+      "details": "Form validation prevented submission of empty fields"
+    }
+  ]
+}
